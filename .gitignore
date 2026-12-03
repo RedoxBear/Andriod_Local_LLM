@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+config/*.env
+!config/*.env.example
+data/
+logs/
+backups/
+dist/
+*.sqlite
+*.sqlite3
+*.db
+*.gguf
+*.onnx
+*.apk
+*.key
+*.pem
